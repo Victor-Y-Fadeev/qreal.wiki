@@ -2,6 +2,8 @@
 --------
 Задачи этого проекта: реализовать генерацию кода в RuC, добавить контроллер ЙоТик v1.0, наладить связь контроллера и TRIK Studio.
 
+Полезная информация - [`QReal Wiki`](https://github.com/qreal/qreal/wiki).
+
 Основная ветка - [`iotik-v1-0`](https://github.com/Victor-Y-Fadeev/qreal). Разработка производится в [Qt Creator](https://info.qt.io/download-qt-for-application-development), файл проекта [`./qrealRobots.pro`](https://github.com/Victor-Y-Fadeev/qreal/blob/iotik-v1-0/qrealRobots.pro).
 
 Разработчики
