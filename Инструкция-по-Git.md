@@ -44,7 +44,7 @@ $ git push --set-upstream origin your-new-branch
 
 Получение удаленной ветки:
 ```
-$ git checkout --track origin/remote-branch
+$ git checkout --track origin/server-branch
 ```
 
 Переключение на другую ветку:
@@ -52,5 +52,34 @@ $ git checkout --track origin/remote-branch
 $ git checkout other-branch
 ```
 
-Отмена изменений, удаление веток
+Откат изменений и удаление веток
 --------------------------------
+Внимание, использовать только в крайнем случай!
+
+Откат индексации и изменений (всех файлов) до последнего коммита:
+```
+$ git reset HEAD .
+$ git checkout .
+```
+
+Изменение файлов и комментария последнего коммита с перезаписью на сервере:
+```
+$ git add .
+$ git commit --amend -m 'New comments'
+$ git push --force
+```
+
+Удаление локальной ветки:
+```
+$ git branch -d remove-branch
+```
+
+Удаление ветки на сервере:
+```
+$ git push origin --delete remove-server-branch
+```
+
+P.S. На сервере ничего не стирать.
+
+Слияние веток
+-------------
