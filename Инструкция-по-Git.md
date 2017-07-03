@@ -3,7 +3,7 @@
 Настройка имени пользователя и адреса электронной почты:
 ```
 $ git config --global user.name 'Your name'
-$ git config --global user.email mail@example.com
+$ git config --global user.email mail@server.com
 ```
 
 Загрузка репозитория:
@@ -13,3 +13,44 @@ $ git clone https://github.com/user-name/repository
 
 Коммиты и работа с ветками
 --------------------------
+Фиксирование изменений в репозитории - коммит.
+
+Просмотр текущих изменений в репозитории:
+```
+$ git status
+```
+
+Добавление файлов (всех измененных), создание коммита и отправки изменений на сервер:
+```
+$ git add .
+$ git commit -m 'Your comments (where you can use "")'
+$ git push
+```
+
+Список коммитов:
+```
+$ git log
+```
+
+Создание новой ветки (от той в которой вы находитесь!):
+```
+$ git checkout -b your-new-branch
+```
+
+Первая отправка новой ветки на сервер:
+```
+$ git push --set-upstream origin your-new-branch
+```
+
+Получение удаленной ветки:
+```
+$ git checkout --track origin/remote-branch
+```
+
+Переключение на другую ветку:
+```
+$ git checkout other-branch
+```
+
+Отмена изменений, удаление веток
+--------------------------------
