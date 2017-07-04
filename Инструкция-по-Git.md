@@ -11,6 +11,16 @@ $ git config --global user.email mail@server.com
 $ git clone https://github.com/user-name/repository
 ```
 
+Сохранение данных аккаунта (linux):
+```
+$ git config credential.helper store
+```
+
+Удаление данных аккаунта (linux):
+```
+$ git config --unset credential.helper
+```
+
 Коммиты и работа с ветками
 --------------------------
 Фиксирование изменений в репозитории - коммит.
