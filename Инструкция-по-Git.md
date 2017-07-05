@@ -89,6 +89,11 @@ $ git branch -d remove-branch
 
 Удаление ветки на сервере:
 ```
+$ git push origin :remove-server-branch
+```
+
+Полное стирание ветки на сервере:
+```
 $ git push origin --delete remove-server-branch
 ```
 
