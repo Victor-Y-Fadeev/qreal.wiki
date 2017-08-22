@@ -5,12 +5,21 @@
 
 Установка и настройка
 ---------------------
-Установить `*.exe` и скопировать путь до целевой папки, например - `C:/Users/user_name/AppData/Local/Programs/Python/Python36`.
+- Открыть `*.exe` установщик
+- Поставить флаг `Add Python 3.6 to PATH`
+- Нажать `Install Now`
 
-Добавить в переменную PATH, по аналогии с настройкой TRIK, пути до папок с `python.exe` и `pip3.exe`.
-Обычно это - `C:/Users/user_name/AppData/Local/Programs/Python/Python36` и `C:/Users/user_name/AppData/Local/Programs/Python/Python36/Scripts`.
+![Python](https://drive.google.com/uc?export=view&id=0B6P3xK-GWT6zUENidlROUVRuWkk)
 
 Открыть командную строку и выполнить:
 ```
 $ pip3 install pyserial
 ```
+
+#### Ручное добавление путей в PATH
+
+Во время установки `*.exe`, скопировать путь до целевой папки, например - `C:/Users/user_name/AppData/Local/Programs/Python/Python36`.
+
+Добавить в переменную PATH, по аналогии с настройкой TRIK, пути до папок с `python.exe` и `pip3.exe`.
+Обычно это - `C:/Users/user_name/AppData/Local/Programs/Python/Python36` и `C:/Users/user_name/AppData/Local/Programs/Python/Python36/Scripts`.
+
