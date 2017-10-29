@@ -13,7 +13,7 @@
 - [Виктор Фадеев](https://github.com/Victor-Y-Fadeev) (victor.y.fadeev@gmail.com)
 - [Егор Аникин](https://github.com/Egor-Anikin) (egor-anikin@inbox.ru)
 - [Константин Кречетов](https://github.com/KostyaKrechetov) (dyh-174@mail.ru)
-- [Муса Халилов](https://github.com/MSHLSR)
+- [Муса Халилов](https://github.com/MSHLSR) (halilovmusa@gmail.com)
 - [Павел Кижнеров](https://github.com/RexTremendaeMajestatis) (stigma-diabolicum@yandex.ru)
 - [Платон Федоров](https://github.com/fedorovplaton) (fedorov.platon.edu@gmail.com)
 
