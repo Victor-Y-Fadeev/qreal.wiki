@@ -10,6 +10,10 @@ $ git config --global user.email mail@server.com
 ```
 $ git clone https://github.com/user-name/repository
 ```
+Загрузка всех подмодулей:
+```
+$ git submodule update --init --recursive
+```
 
 Сохранение данных аккаунта (linux):
 ```
